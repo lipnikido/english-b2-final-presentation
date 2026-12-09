@@ -3,7 +3,7 @@
 Final presentation, Advanced English B (B2). Roy & Ido. 15 minutes, two articles.
 
 ## Articles
-1. Yenkimaleki, M., & van Heuven, V. J. (2023). Effect of pedagogic intervention in enhancing speech fluency by EFL students: A longitudinal study. *Language Teaching Research*. https://doi.org/10.1177/13621688231205017
+1. Yenkimaleki, M., & van Heuven, V. J. (2026). Effect of pedagogic intervention in enhancing speech fluency by EFL students: A longitudinal study. *Language Teaching Research, 30*(5), 2822–2845. https://doi.org/10.1177/13621688231205017 (first published online 2023)
 2. Lin, Y., Wang, B., Zhang, G., & Su, Y. (2025). The relations among foreign language anxiety, academic buoyancy and willingness to communicate in EFL classroom. *Frontiers in Psychology, 16*, 1634054. https://doi.org/10.3389/fpsyg.2025.1634054
 
 Put the article PDFs in `materials/articles/`.
@@ -30,7 +30,10 @@ Put the article PDFs in `materials/articles/`.
 - Always run `git pull` before you start, and commit small changes often.
 
 ## Open tasks (from the review)
-- [ ] Check slides 4, 6 and 11 against the full text of Article 1 (technique names, +1.74/+0.37, raters, delay)
+- [x] Checked slides 4, 6 and 11 against the full text of Article 1. The figures are correct (details in `review/`)
+- [ ] Script, slide 6: fix the definition of chunking. In the paper it means splitting a long sentence into short ones, not learning phrases together
+- [ ] Add the L1–L2 fluency correlation (ρ = .90) and the result that contradicted the authors' hypothesis
+- [ ] Add Article 1's weaknesses: no blind raters, only human ratings, possible ceiling effect
 - [ ] Rewrite slide 12 around the three links between the articles
 - [ ] New slide: source credibility
 - [ ] Fix the empty images on slides 5, 7 and 9, and the unreadable links on the dark slides
