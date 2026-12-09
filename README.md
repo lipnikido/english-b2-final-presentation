@@ -12,7 +12,8 @@ Put the article PDFs in `materials/articles/`.
 | Folder | What's in it |
 |---|---|
 | `presentation/` | The deck (`Speaking_Final.pptx`) |
-| `script/roy.md`, `script/ido.md` | Each speaker's script. **Edit only your own file.** |
+| `script/roy.md`, `script/ido.md` | Each speaker's script (updated). **Edit only your own file.** |
+| `script/script_he.md`, `script/script_bilingual.html` | Full Hebrew translation, plus a side-by-side English/Hebrew version |
 | `script/Speaking_Final_Script.docx` | Original full script, kept for reference |
 | `materials/guidelines/` | Lecturer's guidelines, presentation rubric, speaking criteria |
 | `review/review_he.html` | Review of the deck against the rubric, with a gap list (Hebrew). Download it and open it in a browser. |
@@ -22,7 +23,7 @@ Put the article PDFs in `materials/articles/`.
 |---|---|
 | 1, 2, 4, 5, 6, 10 | Roy |
 | 3, 7, 8, 9, 12 | Ido |
-| 11, 13 | Shared |
+| 11, 11b (new), 13 | Shared |
 
 ## How to work in parallel
 - Git can't merge two versions of a `.pptx`. Only one person edits the deck at a time. Before you open it, open an issue called `deck: locked by <name>`, and close it once you push.
@@ -31,11 +32,8 @@ Put the article PDFs in `materials/articles/`.
 
 ## Open tasks (from the review)
 - [x] Checked slides 4, 6 and 11 against the full text of Article 1. The figures are correct (details in `review/`)
-- [ ] Script, slide 6: fix the definition of chunking. In the paper it means splitting a long sentence into short ones, not learning phrases together
-- [ ] Add the L1–L2 fluency correlation (ρ = .90) and the result that contradicted the authors' hypothesis
-- [ ] Add Article 1's weaknesses: no blind raters, only human ratings, possible ceiling effect
-- [ ] Rewrite slide 12 around the three links between the articles
-- [ ] New slide: source credibility
+- [x] Script updated: chunking definition, ρ = .90, weaknesses, new credibility slide 11b, rewritten synthesis (slide 12)
+- [ ] Deck: add slide 11b and update slides 4, 8, 11, 12 and 13 to match the script
 - [ ] Fix the empty images on slides 5, 7 and 9, and the unreadable links on the dark slides
 - [ ] Full APA reference slide
 - [ ] Fill the time gap (about 4 minutes) and time a full rehearsal with a stopwatch
