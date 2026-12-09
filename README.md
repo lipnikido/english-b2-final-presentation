@@ -22,8 +22,10 @@ Put the article PDFs in `materials/articles/`.
 | Slides | Owner |
 |---|---|
 | 1, 2, 4, 5, 6, 10 | Roy |
-| 3, 7, 8, 9, 12 | Ido |
-| 11, 11b (new), 13 | Shared |
+| 3, 7, 8, 9, 13 | Ido |
+| 11, 12 (new: credibility), 14 | Shared |
+
+In the script files, slide 11b is slide 12 in the deck, and slides 12 and 13 there are 13 and 14 in the deck.
 
 ## How to work in parallel
 - Git can't merge two versions of a `.pptx`. Only one person edits the deck at a time. Before you open it, open an issue called `deck: locked by <name>`, and close it once you push.
@@ -33,9 +35,7 @@ Put the article PDFs in `materials/articles/`.
 ## Open tasks (from the review)
 - [x] Checked slides 4, 6 and 11 against the full text of Article 1. The figures are correct (details in `review/`)
 - [x] Script updated: chunking definition, ρ = .90, weaknesses, new credibility slide 11b, rewritten synthesis (slide 12)
-- [ ] Deck: add slide 11b and update slides 4, 8, 11, 12 and 13 to match the script
-- [ ] Fix the empty images on slides 5, 7 and 9, and the unreadable links on the dark slides
-- [ ] Full APA reference slide
+- [x] Deck updated to match the script: new credibility slide (12), chart on slide 4, cards replacing the empty images on 5, 7 and 9, readable links, full APA references (14), new notes on every slide
 - [ ] Fill the time gap (about 4 minutes) and time a full rehearsal with a stopwatch
 - [ ] Point-form cue cards (the lecturer collects the notes)
 - [ ] Prepare answers to likely audience questions
